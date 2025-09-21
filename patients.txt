@@ -1,0 +1,8 @@
+Patient ID: PI001
+Name: Dev Patel
+Gender: Male
+Age: 16
+Disease: Fever
+Admit Date: 2024-10-21
+---------------------------------------------
+
